@@ -198,17 +198,7 @@ Each service includes an `azure-pipelines.yml` file for automated:
 - Kubernetes dashboard for cluster monitoring
 - Health checks for all microservices
 
-## 🤝 Contributing
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 👥 Team
 
@@ -216,20 +206,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Platform**: Insomea Platform
 - **Architecture**: Microservices with GitOps
 
-## 🆘 Support
 
-For support and questions:
-1. Check the [Issues](../../issues) page
-2. Review the documentation in each service directory
-3. Contact the development team
-
-## 🔗 Related Documentation
-
-- [Azure Kubernetes Service Documentation](https://docs.microsoft.com/en-us/azure/aks/)
-- [Terraform Azure Provider](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs)
-- [Spring Boot Documentation](https://spring.io/projects/spring-boot)
-- [React Documentation](https://reactjs.org/docs/getting-started.html)
-
----
 
 **Note**: This is a production-ready microservices platform implementing modern DevOps practices with infrastructure as code, containerization, and GitOps deployment strategies.
